@@ -6,6 +6,16 @@ A Flutter proxy-management interface and design prototype inspired by v2rayN, wi
 
 > **Important: this version simulates connection status and traffic statistics. It does not include a real V2Ray/Xray core or establish an actual proxy tunnel.**
 
+## 3-minute UI walkthrough (no actual proxy connection)
+
+Start the Linux local development version using the instructions below:
+
+1. Open Servers and add a synthetic entry: name Demo, address demo.invalid (reserved test domain), port 10000, and one available protocol option. Do not enter real credentials.
+2. Create a Demo group; practice assigning, searching and editing the entry.
+3. Connect; after a short delay, the UI should show **simulated** time and upload/download statistics. Disconnect should return to the disconnected state.
+
+**These values are simulated and do not establish a real network connection.** Losing test entries after quitting is consistent with the current in-memory state, not an old-data migration failure. Actual proxy functionality, security settings and persistent storage still require separate implementation and verification.
+
 ## Features and status
 
 | Feature | Current status |
